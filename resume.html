@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <title>Son Yu Sang — Resume</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', 'Segoe UI', sans-serif;
+      font-size: 10.5pt;
+      color: #1a1a1a;
+      background: #fff;
+      padding: 0;
+    }
+
+    /* Print: A4 */
+    @page { size: A4; margin: 14mm 16mm; }
+    @media print {
+      body { padding: 0; }
+      .no-print { display: none; }
+    }
+
+    .page { max-width: 760px; margin: 0 auto; padding: 32px 40px; }
+
+    /* ── Header ── */
+    .header { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #1a1a1a; padding-bottom: 12px; margin-bottom: 20px; }
+    .header-left h1 { font-size: 24pt; font-weight: 700; letter-spacing: -0.5px; }
+    .header-left .title { font-size: 10pt; color: #555; margin-top: 3px; }
+    .header-right { text-align: right; font-size: 9pt; color: #444; line-height: 1.8; }
+    .header-right a { color: #1a5cdb; text-decoration: none; }
+
+    /* ── Section ── */
+    .section { margin-bottom: 18px; }
+    .section-title {
+      font-size: 9.5pt; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 1.2px; color: #1a5cdb;
+      border-bottom: 1px solid #d0d7e3; padding-bottom: 3px; margin-bottom: 10px;
+    }
+
+    /* ── Education ── */
+    .edu-row { display: flex; justify-content: space-between; align-items: baseline; }
+    .edu-row h3 { font-size: 11pt; font-weight: 600; }
+    .edu-row span { font-size: 9pt; color: #666; }
+    .edu-sub { color: #555; font-size: 9.5pt; margin: 2px 0; }
+    .edu-detail { font-size: 9pt; color: #666; line-height: 1.6; margin-top: 4px; }
+
+    /* ── Skills ── */
+    .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 24px; }
+    .skill-row { font-size: 9.5pt; line-height: 1.7; }
+    .skill-row strong { color: #1a1a1a; min-width: 110px; display: inline-block; }
+    .skill-row span { color: #555; }
+
+    /* ── Project ── */
+    .proj { margin-bottom: 12px; }
+    .proj-header { display: flex; justify-content: space-between; align-items: baseline; }
+    .proj-header h3 { font-size: 10.5pt; font-weight: 600; }
+    .proj-header span { font-size: 9pt; color: #666; }
+    .proj-meta { font-size: 9pt; color: #555; margin: 2px 0 4px; }
+    .proj-meta strong { color: #1a5cdb; }
+    .proj-desc { font-size: 9.5pt; color: #333; line-height: 1.6; }
+    .proj-desc li { margin-left: 16px; margin-bottom: 2px; }
+
+    /* ── Experience ── */
+    .exp { margin-bottom: 10px; }
+    .exp-header { display: flex; justify-content: space-between; align-items: baseline; }
+    .exp-header h3 { font-size: 10.5pt; font-weight: 600; }
+    .exp-header span { font-size: 9pt; color: #666; }
+    .exp-desc { font-size: 9.5pt; color: #555; line-height: 1.6; margin-top: 2px; }
+    .badge-inline {
+      display: inline-block; background: #e8f0fe; color: #1a5cdb;
+      border-radius: 3px; padding: 1px 6px; font-size: 8.5pt; font-weight: 600; margin-left: 6px;
+    }
+    .badge-green { background: #e6f4ea; color: #1e7e34; }
+
+    /* ── Print button ── */
+    .print-btn {
+      display: block; margin: 20px auto 0; padding: 10px 28px;
+      background: #1a5cdb; color: #fff; border: none; border-radius: 6px;
+      font-size: 10pt; font-weight: 600; cursor: pointer;
+    }
+    .print-hint { text-align: center; color: #888; font-size: 9pt; margin-top: 6px; }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- Header -->
+  <div class="header">
+    <div class="header-left">
+      <h1>Son Yu Sang</h1>
+      <div class="title">AI Engineering Student · Chosun University</div>
+    </div>
+    <div class="header-right">
+      sang33sa@gmail.com<br/>
+      <a href="https://github.com/yusang-hub">github.com/yusang-hub</a><br/>
+      Gwangju, South Korea
+    </div>
+  </div>
+
+  <!-- Education -->
+  <div class="section">
+    <div class="section-title">Education</div>
+    <div class="edu-row">
+      <h3>Chosun University</h3>
+      <span>Mar 2022 – Present</span>
+    </div>
+    <div class="edu-sub">B.S. in Artificial Intelligence Engineering &nbsp;·&nbsp; 3rd Year</div>
+    <div class="edu-detail">
+      GPA: 3.671 / 4.5 &nbsp;·&nbsp;
+      Coursework: Machine Learning, Deep Learning, Data Structures &amp; Algorithms, Web Programming, Linear Algebra, Probability &amp; Statistics, Computer Architecture
+    </div>
+  </div>
+
+  <!-- Skills -->
+  <div class="section">
+    <div class="section-title">Skills</div>
+    <div class="skills-grid">
+      <div class="skill-row"><strong>Python</strong> <span>Intermediate</span></div>
+      <div class="skill-row"><strong>pandas / numpy</strong> <span>Intermediate</span></div>
+      <div class="skill-row"><strong>C / C++</strong> <span>Basic</span></div>
+      <div class="skill-row"><strong>Quantitative Analysis</strong> <span>Intermediate</span></div>
+      <div class="skill-row"><strong>Java</strong> <span>Basic</span></div>
+      <div class="skill-row"><strong>Backtesting Systems</strong> <span>Basic</span></div>
+      <div class="skill-row"><strong>Git / GitHub</strong> <span>Intermediate</span></div>
+      <div class="skill-row"><strong>Multi-Agent Systems</strong> <span>Basic</span></div>
+    </div>
+  </div>
+
+  <!-- Projects -->
+  <div class="section">
+    <div class="section-title">Projects</div>
+    <div class="proj">
+      <div class="proj-header">
+        <h3>Quant Model — Automated US Stock Trading System</h3>
+        <span>May 2026 – Present</span>
+      </div>
+      <div class="proj-meta">
+        <strong>Tech Stack:</strong> Python · pandas · yfinance · Multi-Agent AI · Backtesting Framework &nbsp;|&nbsp;
+        <strong>Role:</strong> Solo Developer (Full Pipeline)
+      </div>
+      <ul class="proj-desc">
+        <li>Built a full end-to-end automated trading system for NASDAQ 100 stocks from scratch</li>
+        <li>Designed a 4-agent parallel AI analysis team: Financial Analyst, News Sentiment, Sector Researcher, Timing Analyst → Strategy Planner</li>
+        <li>Implemented automated scheduler with real-time buy/sell/rotation execution and risk management (VIX gate, composite score filter, sector cap)</li>
+        <li>Developed a unified backtesting framework with OOS validation: <strong>CAGR +63%, Sharpe Ratio 2.99</strong> (out-of-sample, 2019–2024)</li>
+        <li>GitHub: <a href="https://github.com/yusang-hub/quant_model">github.com/yusang-hub/quant_model</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Experience -->
+  <div class="section">
+    <div class="section-title">Experience</div>
+
+    <div class="exp">
+      <div class="exp-header">
+        <h3>Dacon AI Bias Challenge <span class="badge-inline badge-green">8th Place</span></h3>
+        <span>2024</span>
+      </div>
+      <div class="exp-desc">
+        Detected and mitigated bias in AI model outputs across demographic groups.
+        Ranked 8th place out of all participants in a national AI competition hosted on Dacon platform.
+      </div>
+    </div>
+
+    <div class="exp">
+      <div class="exp-header">
+        <h3>AI Challenge — Generative AI Text Detection <span class="badge-inline">Competition</span></h3>
+        <span>2024</span>
+      </div>
+      <div class="exp-desc">
+        Developed a binary classifier to distinguish human-written text from AI-generated content.
+        Applied NLP feature engineering and machine learning techniques.
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Career Goals -->
+  <div class="section">
+    <div class="section-title">Career Goals</div>
+    <div style="font-size:9.5pt; color:#333; line-height:1.8;">
+      <strong>01 Data Center Engineer</strong> — Design and operate large-scale compute and data infrastructure with high reliability<br/>
+      <strong>02 Infrastructure / MLOps</strong> — Automate and operationalize ML training and serving pipelines for production AI<br/>
+      <strong>03 Applied AI Developer</strong> — Build AI-powered applications that solve real-world problems at scale
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <div class="section">
+    <div class="section-title">Contact</div>
+    <div style="font-size:9.5pt; line-height:1.9; color:#333;">
+      Email: <a href="mailto:sang33sa@gmail.com">sang33sa@gmail.com</a> &nbsp;·&nbsp;
+      GitHub: <a href="https://github.com/yusang-hub">github.com/yusang-hub</a>
+    </div>
+  </div>
+
+</div>
+
+<!-- Print Button (not printed) -->
+<div class="no-print" style="text-align:center; padding-bottom:30px;">
+  <button class="print-btn" onclick="window.print()">PDF로 저장 (Ctrl+P)</button>
+  <p class="print-hint">프린트 창 → 대상: PDF로 저장 → 여백: 없음 선택 권장</p>
+</div>
+
+</body>
+</html>
